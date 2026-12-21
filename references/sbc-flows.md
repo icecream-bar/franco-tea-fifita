@@ -59,9 +59,13 @@ Panel `.ut-squad-builder-view`. **Se resetea a defaults cada vez que se abre** (
 8. Click en la fila deseada → wait 2400 → `UTSwapComparePlayersViewController` → click `role=button[name="Swap Player"]` (≈ 1537, 500) → wait 2500 → carta añadida; vuelve a Club Search (mismo panel, filtros persisten).
 9. Siguiente slot: chevron `'<'` (1386, 201) → wait ~1500 → click en el nuevo slot…
 
+> ⛔ En Club Search manual, si el resultado trae un TOTW primero (`sbsScore` 513/425/1038) **no lo elijas** sin confirmación del usuario: elige la fila común (p. ej. 410/830).
+
 Notas: no se puede meter dos copias del mismo jugador en una escuadra; el resultado suele salir ordenado por `sbsScore` descendente (los TOTW primero); el input de nombre (`input[placeholder="Type Player Name"]`) no filtra de forma fiable.
 
 ## §C — SBC one-click (Work Area): 85+, 83+ TOTW
+
+> ⛔ **Antes de seleccionar cualquier carta:** solo oros comunes untradeables (`item._rareflag === 0`). Nunca metas TOTW/especiales (rf≠0/3) ni jugadores importantes sin confirmación explícita del usuario (ver SKILL.md, regla 5).
 `UTOneClickSBCWorkAreaSplitViewController`. Left: `c.leftController.view` (`_grid`, `_autoSelectButton`, `_reviewButton`, `_filterButton`, `_deselectButton`, `_tabBar`, `_header`) y `c.leftController.viewModel`:
 - `_selectedItemIds` (Set), `_itemScoreMap` (Map id→sbsScore), `_sortDirection` ('asc'/'desc'), `_activeTab` ('club'/'storage'), `_pageSize` 30.
 - `vm.getSelectedScore()`, `vm.getSelectedCount()`, `vm.getSelectionLimit()` (30), `vm._currentState()` → `{items, currentPage, serverOffset, retrievedAll}`.
