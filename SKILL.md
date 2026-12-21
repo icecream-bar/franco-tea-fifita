@@ -17,8 +17,9 @@ Playbook para operar el club desde el navegador real del usuario (Chrome + exten
 2. **"Quick Open" solo dentro de My Packs propios.** Si en la vista de Packs ya no aparece "My Packs" (o el botón Quick Open va con precio), para: lo que sigue son ofertas de pago de la tienda.
 3. **Verifica con el estado JS antes de enviar un SBC** (eval world `'main'`): requisitos en verde, botón Submit habilitado, y cartas correctas (untradeable si toca, rating, que no sean de la plantilla activa).
 4. **Protege los TOTW y la plantilla activa.** En el Squad Builder pon **Rarity = Common** (evita rf3/TOTW), **Exclude Active Squad Players = ON** y **Untradeables Only** según el caso. No toques el Work Area (no se consume, pero puede ser del usuario).
-5. **Antes de vender (o de tocar algo caro) propón la lista y precios al usuario y espera su OK.**
-6. En `execute` no hay `setTimeout` global: usa `tools.browse.wait_for({tab, ms})` o `await new Promise(r => setTimeout(r, ms))` dentro de un eval.
+5. **Solo cartas de oro comunes como fodder; nunca especiales ni jugadores importantes.** Las cartas especiales (rf≠0/3), los TOTW y cualquier jugador que el usuario señale como importante son intocables: no los uses en SBCs aunque el score salga más barato (p. ej. 83+ TOTW). Si no alcanza el score con oros comunes, pide permiso antes de gastar nada más.
+6. **Antes de vender (o de tocar algo caro) propón la lista y precios al usuario y espera su OK.**
+7. En `execute` no hay `setTimeout` global: usa `tools.browse.wait_for({tab, ms})` o `await new Promise(r => setTimeout(r, ms))` dentro de un eval.
 
 ## Cómo pilotar la app
 - Herramientas: `tools.browse.eval({tab, world:'main', expression})`, `tools.browse.click({tab, x, y})` o `{tab, selector}`, `tools.browse.press`, `tools.browse.wait_for`, `tools.browse.navigate`.
@@ -42,7 +43,7 @@ Detalle paso a paso con selectores y coordenadas: **`references/sbc-flows.md`**.
 3. **10x 82+ ×3** (11 jugadores, media ≥81, ≥1 TOTW → sobre de 10× 82+): receta 10×83 comunes + 1 TOTW 83.
 4. **85+ ×3** (5.000 score → 1 oro 85+): receta 6×84 comunes + 1 bronce = 5.000 exacto.
 5. **Winter Wildcards Crafting en bucle** con todos los oros comunes untradeables ≤82 (Rarity Common, OVR 45-82, Sort Low to High): cada envío da un 5x79+ pack; ábrelos y recicla los 79-82 hasta que no llegue para 7.
-6. **83+ TOTW 1-14 Upgrade**: cuello de botella = TOTW. Cuesta 15.000 score (~18×84 comunes + 3 bronces, o especiales 86 sobrantes). Úsalo solo cuando se agoten los TOTW y con cartas que no necesites.
+6. **83+ TOTW 1-14 Upgrade**: cuello de botella = TOTW. Cuesta 15.000 score (p. ej. 18×84 comunes + 3 bronces; SOLO oros comunes untradeables, nunca especiales ni TOTW). Úsalo solo cuando se agoten los TOTW y el usuario lo pida.
 
 Economía, tabla de SBCs, tabla de `sbsScore`, recetas y reglas de parada: **`references/grind-plan.md`**.
 
