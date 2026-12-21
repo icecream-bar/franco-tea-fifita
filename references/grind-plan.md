@@ -41,6 +41,6 @@ Tras cada tanda larga, mira el contador del hub: `EA SBC Softban Limit: Hourly x
 - Si un Build llena **menos de 7** (o falla `Requirements 2/2` / Submit sigue `disabled`): **no envíes**; deja constancia de lo que falta y qué cartas quedaron en el squad parcial. Abre los sobres pendientes y reintenta si con eso alcanza.
 - Verifica siempre: `tradable === false` (si el filtro lo pide), `_rating` dentro del rango, `_rareflag === 0`, `!limitedUseType && !loans`, id/definitionId fuera de la plantilla activa.
 - No vendas ni quick-sell sin permiso. No toques las cartas 84+ ni especiales al vender "fodder malo".
-- **Solo oros comunes untradeables como fodder** (nunca especiales rf≠0/3, TOTW ni jugadores señalados como importantes). Si el score no alcanza con oros comunes, pide permiso antes de gastar nada más.
+- **En SBC solo se meten jugadores comunes de oro, plata o bronce** (nunca especiales rf≠0/3, TOTW ni jugadores señalados como importantes). Excepción: solo si el usuario lo indica para un desafío importante y con su confirmación previa. Si el score no alcanza con cartas comunes, pide permiso antes de gastar nada más.
 - Los sobres ganados van a Store → My Packs (no se abren solos). Abrirlos siempre con el guard de §D.
 - Tiempos: ~30-35 s por ciclo WW; ~15-20 s por carta listada en el mercado. Trocea en `execute` de ~95 s.
