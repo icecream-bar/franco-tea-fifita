@@ -1,4 +1,4 @@
-# ea-fc-ut-grind
+# franco-tea-fifita · ea-fc-ut-grind
 
 Skill para que tu agente (OpenCode / Claude) grindee la Web App de **EA SPORTS FC Ultimate Team** desde tu propio Chrome: completa SBCs (diarios, 10x 82+, 85+, Winter Wildcards Crafting…), abre tus sobres y vende jugadores tradeables para generar monedas.
 
@@ -7,7 +7,7 @@ Skill para que tu agente (OpenCode / Claude) grindee la Web App de **EA SPORTS F
 - Copiar esta carpeta a tus skills:
 
 ```bash
-git clone https://github.com/icecream-bar/ea-fc-ut-grind-skill ~/.config/opencode/skills/ea-fc-ut-grind
+git clone https://github.com/icecream-bar/franco-tea-fifita ~/.config/opencode/skills/ea-fc-ut-grind
 ```
 
 ## Uso
